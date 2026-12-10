@@ -28,7 +28,6 @@ semaforo-doble-de10-lite/
 ├── Semaforo.v            # Módulo principal con FSM de 5 estados y lógica de salidas
 ├── *.sof                 # Bitstream sintetizado para la FPGA MAX 10
 └── README.md             # Documentación técnica del proyecto
-```[cite: 15, 16, 22, 35]
 
 ---
 
