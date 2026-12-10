@@ -44,3 +44,5 @@ semaforo-doble-de10-lite/
    * Conecta la tarjeta DE10-Lite por USB (`J3`), abre **Tools > Programmer**, selecciona `USB-Blaster [USB-0]` en modo `JTAG`, carga el `.sof`, marca `Program/Configure` y presiona **Start**.
 4. **Probar operación:**
    * Usa `KEY1` (`PIN_A7`) para reiniciar a `S0`, `SW0` (`PIN_C10`) en `0` para el modo intermitente y `SW0` en `1` para iniciar la secuencia `S1 -> S2 -> S3 -> S4 -> S1`.
+   <img width="900" height="1600" alt="imagen" src="https://github.com/user-attachments/assets/f732d312-b6cc-4043-af7c-89ef3a07f026" />
+
